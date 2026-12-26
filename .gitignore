@@ -221,3 +221,10 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Local authoring tools and Pages output
+/.agents/
+/_site/
+/.jekyll-cache/
+/.jekyll-metadata
+/.playwright-cli/

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="384" height="384" viewBox="0 0 96 96">
+  <title>RecCity bin location</title>
+  <defs><linearGradient id="sunset" x2="0.3" y2="1"><stop stop-color="#ffb94e"/><stop offset="1" stop-color="#ff8000"/></linearGradient></defs>
+  <path fill="url(#sunset)" stroke="#0b0e14" stroke-width="3" d="M48 94C39 86 10 60 10 40a38 38 0 1 1 76 0c0 20-29 46-38 54Z"/>
+  <circle cx="48" cy="40" r="30" fill="#101319"/>
+  <path fill="#ff8000" d="M24 30h48l-6 22H30z"/>
+  <path stroke="#171a21" stroke-width="4" d="m35 32 3 20m10-20v20m13-20-3 20"/>
+  <path stroke="#fff4dd" stroke-linecap="round" stroke-width="5" d="M24 29h48M32 53h32"/>
+</svg>
