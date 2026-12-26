@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 560" role="img" aria-labelledby="title">
+<title id="title">A roll-off bin on the Hamilton waterfront</title>
+<defs>
+  <linearGradient id="sky" x2="0" y2="1">
+    <stop stop-color="#c8522b"/><stop offset=".42" stop-color="#ff9e42"/><stop offset=".72" stop-color="#ffce76"/><stop offset="1" stop-color="#bb7049"/>
+  </linearGradient>
+  <linearGradient id="metal" x2="0" y2="1">
+    <stop stop-color="#ff9b32"/><stop offset=".42" stop-color="#f36b13"/><stop offset="1" stop-color="#ba3b0e"/>
+  </linearGradient>
+  <linearGradient id="glow" x2="0" y2="1">
+    <stop stop-color="#fff9ca"/><stop offset="1" stop-color="#ffdc83"/>
+  </linearGradient>
+  <clipPath id="disc"><circle cx="300" cy="272" r="248"/></clipPath>
+  <pattern id="truss" width="36" height="26" patternUnits="userSpaceOnUse" y="210">
+    <path d="M0 0l18 26L36 0" fill="none" stroke="#35313a" stroke-width="3"/>
+  </pattern>
+  <g id="rib" stroke-linejoin="round">
+    <path fill="#782715" d="M0 0l13-3v100l-13 4z"/>
+    <path fill="#ff8021" d="M-6-1l10-2V98l-10 3z"/>
+    <path d="M-6-1v101" stroke="#ffba53" stroke-width="3"/>
+  </g>
+  <g id="wheel"><circle r="17" fill="#0b0e14"/><circle r="11" fill="#4a4b52"/><circle r="6" fill="#161822"/></g>
+</defs>
+<g clip-path="url(#disc)">
+  <path fill="url(#sky)" d="M0 0h600v550H0z"/>
+  <circle cx="300" cy="147" r="96" fill="url(#glow)"/>
+  <g fill="#ffe194" opacity=".7">
+    <path d="M38 122h157l-25 5H45zM70 109l113-5 57 4zM345 165l147-6 48 6zM435 118l101-8 36 5z"/>
+  </g>
+  <path fill="#9c5444" d="M0 172l69-12 68 19 72-16 78 36 72-4 80-11 85-27 98-5v158H0z"/>
+  <path fill="#6b4041" d="M0 195l109-7 61 21 58-9 159 14 113-20 100-5v103H0z"/>
+  <path d="M-5 269h615v155H-5z" fill="#333540"/>
+  <path d="M0 271h600m-510 9h230m53 0h115m-375 15h60m283-3h143M55 315h190m230-4h67" stroke="#e48647" stroke-width="3"/>
+  <g fill="#35313a">
+    <path d="M321 210h270v26H321z" fill="url(#truss)"/>
+    <path d="M316 207h277v4H316zm-7 27h283v7H309zm55 5h15v31h-15zm126 0h15v31h-15z"/>
+    <path d="M400 210q40-70 80 0M480 210q45-70 90 0" fill="none" stroke="#35313a" stroke-width="5"/>
+  </g>
+  <path fill="#20222b" d="M0 267v-63h71v-32h7v31h23v-65h10v65h14v-57h9v62l29 12v-20h14v21h7v-40h8v55h18v-13l33 17v18h27v9z"/>
+  <path d="M99 146h13m12 12h11M66 241h106" stroke="#e68945" stroke-width="3" stroke-dasharray="8 4"/>
+  <path fill="#141821" d="m0 354 600-29v235H0z"/>
+  <path d="m0 378 245 112m167-82 188-39M315 546l284-88" stroke="#46404a" stroke-width="3"/>
+</g>
+<g stroke="#12151f" fill="none" stroke-width="4" stroke-linecap="round"><path d="M165 90q9-2 14 6 2-10 12-14m-39 24q6-2 10 4 2-6 8-8m238-21q7-1 12 5 3-7 10-9"/></g>
+<ellipse cx="301" cy="441" rx="251" ry="28" fill="#090b10"/>
+<g stroke="#14141d" stroke-width="6" stroke-linejoin="round">
+  <path d="M40 302l307-54 214 51-337 88z" fill="#712912"/>
+  <path d="M53 305l290-48-4 67-139 55z" fill="#421f1c"/>
+  <path d="M40 302l189 59 13 121-155-58z" fill="#96330f"/>
+  <path d="M229 361l332-62-26 116-293 67z" fill="url(#metal)"/>
+  <path d="m66 322 144 46 9 91-122-45z" fill="#672419"/>
+  <path d="m82 333 111 37 9 64-96-34z" fill="#ad3a0e"/>
+</g>
+<g transform="matrix(1 -.213 -.05 1 278 356)">
+  <use href="#rib"/><use href="#rib" x="54"/><use href="#rib" x="108"/><use href="#rib" x="162"/><use href="#rib" x="216"/>
+</g>
+<path stroke="#18131a" stroke-width="5" stroke-linejoin="round" fill="#fd8227" d="m36 295 311-53 218 51-1 17-333 64-195-62zm36 5 158 47 289-52-172-42z" fill-rule="evenodd"/>
+<path d="m40 297 191 59 328-61M245 469l283-63" stroke="#ffc061" stroke-width="5" fill="none"/>
+<path d="m46 312 185 60 324-62m-313 167 291-65" stroke="#682413" stroke-width="6" fill="none"/>
+<path d="m128 386 18 6 1 13-18-6z" stroke="#171720" stroke-width="9" fill="none"/>
+<use href="#wheel" x="111" y="436"/><use href="#wheel" x="246" y="489"/><use href="#wheel" x="507" y="429"/>
+<ellipse cx="300" cy="295" rx="37" ry="8" fill="#100f17"/>
+<path d="M300 271c-17-22-62-65-62-105a62 62 0 1 1 124 0c0 40-45 83-62 105z" fill="#171a21" stroke="#fff3c5" stroke-width="5"/>
+<circle cx="300" cy="166" r="32" fill="#ff8000"/>
+<path d="m283 165 12 12 23-24" fill="none" stroke="#171a21" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

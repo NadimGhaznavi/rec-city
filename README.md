@@ -1,3 +1,5 @@
-# rec-city
+# RecCity
 
-Recycle City [demo](https://rec-city.osoyalce.com) application.
+Bear & Moose’s proposal for Recycle City. The public walkthrough uses sample movements. The working application is hosted separately.
+
+[Project website and documentation](https://rec-city.osoyalce.com/)

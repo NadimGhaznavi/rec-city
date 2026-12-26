@@ -1,0 +1,88 @@
+# BMFORGE_COMPONENT: bmforge.github-pages; spec_version: 0.2.0
+remote_theme: "NadimGhaznavi/bmtheme"
+
+title: "RecCity"
+subtitle: "Bin tracking for Recycle City"
+description: "Follow a load from a Hamilton yard to its last stop in this Bear & Moose proposal for Recycle City."
+locale: "en-US"
+url: "https://rec-city.osoyalce.com"
+baseurl: ""
+repository: "NadimGhaznavi/rec-city"
+logo: "/pages/images/rec-city.png"
+
+mycount:
+  endpoint: "https://count.osoyalce.com/count"
+  site: "rec-city"
+multilingual:
+  enabled: true
+  default_lang: en
+
+author:
+  name: "Bear & Moose"
+  bio: "A proposal by Nadim-Daniel Ghaznavi"
+  location: "Hamilton, Ontario"
+  email: ""
+  links:
+    - label: "GitHub"
+      url: "https://github.com/NadimGhaznavi"
+    - label: "Website"
+      url: "https://www.osoyalce.com/"
+
+masthead:
+  en:
+    - { title: "Overview", url: "/" }
+    - { title: "Trip", url: "/pages/trip/" }
+    - { title: "Model", url: "/pages/model/" }
+    - { title: "Field trial", url: "/pages/trial/" }
+
+include:
+  - pages
+exclude:
+  - .agents
+  - .github
+  - diagrams
+  - CHANGELOG.md
+  - docs
+  - AGENTS.md
+  - README.md
+  - LICENSE
+  - scripts
+  - tests
+  - templates
+  - components
+  - skills
+  - vendor
+  - node_modules
+  - Gemfile
+  - Gemfile.lock
+  - pyproject.toml
+  - package.json
+  - package-lock.json
+encoding: "utf-8"
+markdown: kramdown
+highlighter: rouge
+kramdown:
+  input: GFM
+  hard_wrap: false
+  auto_ids: true
+  toc_levels: 1..6
+sass:
+  style: compressed
+plugins:
+  - jekyll-paginate
+  - jekyll-sitemap
+  - jekyll-gist
+  - jekyll-feed
+  - jekyll-include-cache
+
+defaults:
+  - scope:
+      path: ""
+      type: pages
+    values:
+      layout: single
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: single

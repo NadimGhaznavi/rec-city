@@ -1,0 +1,54 @@
+/* The theme owns the masthead, sidebar, typography and page grid. */
+.pitch, .perspectives, .ledger, .journey { display: grid; gap: 1.4rem; }
+.pitch { grid-template-columns: 1fr 1.05fr; align-items: center; }
+.pitch img { width: 100%; }
+.eyebrow, .perspectives span, .ledger dt, .trip-step {
+  color: #ffaa32; font-size: .78rem; font-weight: bold;
+  text-transform: uppercase; letter-spacing: .09em;
+}
+.pitch h2 {
+  font-size: clamp(2.5rem, 4.6vw, 4.6rem); line-height: 1.01;
+  letter-spacing: -.055em; border: none; margin: .3em 0; padding: 0;
+}
+.pitch em { color: #ff9934; font-style: normal; display: block; }
+.pitch .btn, .trip-controls button:last-child { color: #101319; background: #ff942e; }
+.pitch .btn:hover, .trip-controls button:last-child:hover { background: #ffb957; }
+.perspectives { grid-template-columns: repeat(3, 1fr); margin-top: 2.4rem; }
+.perspectives section { border-top: 2px solid #ff8000; padding-top: 1rem; }
+.perspectives h3 { margin: .45em 0; }
+.perspectives p, .pitch p:not(.eyebrow), .hint { color: #d3d5dc; }
+.perspectives p { margin: 0; }
+.journey { grid-template-columns: 1fr 1fr; }
+.journey h2 { margin: .3em 0; border: none; }
+.journey p { margin-top: .5rem; }
+#trip-map { background: #262c36; border-radius: 1rem; height: 21rem; isolation: isolate; }
+#trip-map[hidden] { display: none; }
+#trip-map .leaflet-tile-pane { filter: saturate(.5); }
+#trip-map .count-pin {
+  background: #ff942e; border: 3px solid #171a21; border-radius: 50%;
+  color: #12151e; font: bold 18px/30px "DejaVu Sans", sans-serif;
+  text-align: center; box-shadow: 0 3px 9px #0006;
+}
+#trip-map .leaflet-control-attribution a { color: #004777; }
+.journey #story { min-height: 4.8em; }
+.trip-controls { display: flex; flex-wrap: wrap; gap: .65rem; }
+.trip-controls[hidden] { display: none; }
+.trip-controls button { font: inherit; font-weight: bold; cursor: pointer; margin: 0; }
+.trip-controls button:disabled { opacity: .5; cursor: default; }
+.ledger { grid-template-columns: repeat(3, 1fr); gap: 1px; margin: 1.25rem 0; }
+.ledger div { background: #171a21; padding: .85rem; }
+.ledger dd { margin: 0; font-size: 1.8rem; font-weight: bold; line-height: 1.2; }
+.hint { font-size: .875rem; }
+details { border-top: 1px solid #555a62; padding: 1rem 0; }
+summary { font-weight: bold; cursor: pointer; color: #ffad49; }
+summary:hover { color: #fff; }
+@media (max-width: 65rem) {
+  .pitch, .journey { grid-template-columns: 1fr; }
+  .pitch img { max-width: 26rem; justify-self: center; }
+  .pitch em { display: inline; }
+  .perspectives { grid-template-columns: 1fr; }
+  #trip-map { height: 16rem; }
+}
+@media (max-width: 36rem) {
+  .ledger { grid-template-columns: repeat(2, 1fr); }
+}
