@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+## [0.1.0] - 2026-12-26
+
 ### Summary
 
 Bear & Moose presents a bin tracking proposal for Recycle City with an illustrated walkthrough and a public guide to the business model.
